@@ -1,0 +1,11 @@
+{
+  "name": "weatherpro",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "vite build",
+    "build:server": "esbuild server/index.ts --bundle --platform=node --outfile=dist/server.js --external:express --external:axios",
+    "start": "node dist/server.js",
+    "dev": "npm run dev:original"
+  }
+}
